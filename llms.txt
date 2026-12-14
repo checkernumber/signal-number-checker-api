@@ -1,5 +1,5 @@
 # CheckNumber Signal Number Checker API
-> Official integration context generated from the checked API expansion manifest.
+The CheckNumber Signal Number Checker API processes uploaded files asynchronously. Use the tables below to compare upload limits, billing minimums and exported columns.
 
 ## Canonical resources
 - [signal](https://docs.checknumber.ai/signal-checker)
